@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://adityaagrawal04.github.io/sitemap.xml
+Sitemap: https://adityaagrawal04.github.io/gemini-veo-watermark-remover/sitemap.xml
